@@ -22,8 +22,6 @@ Since this is a static website, you don't need to install any servers or package
 1. **Download or Clone the Repository:**
    ```bash
    git clone [https://github.com/ZainabBhatti2005/TIMETABLE_SEDEPARTEMENT.git](https://github.com/ZainabBhatti2005/TIMETABLE_SEDEPARTEMENT.git)
-   ├── index.html          # Main HTML file containing the timetable structure
-├── style.css           # Styling, colors, and layout configurations
-├── favicon.ico         # Custom browser icon
-└── README.md           # Project documentation
+
+   
 Created by Zainab Bhatti — feel free to reach out!
